@@ -1,3 +1,5 @@
+> TODO: check consistency of this content with DCC guides
+
 # Building reproducible research software
 
 A three-day course on Python and GitHub. Every day runs **9:30-15:30** (lunch 60', short breaks, and a flexible buffer at the end of days 1 and 2).
@@ -1062,6 +1064,7 @@ Use for a practical that overran, extra questions or helping people catch up. If
 
 ##	15:30	-	Good bye
 
+> TODO: Add git refresher to HW
 
 # 🌞 DAY 3 - Collaborative software development 🌞	
 
